@@ -3,10 +3,8 @@ import { Injectable } from '@nestjs/common';
 @Injectable()
 export class AppService {
   getHello(): string {
-    return 'Hello Storage!';
+    return 'Inventory API is running! It is working fine';
   }
 
-  getHello2(): string {
-    return 'Hello Storage!';
-  }
+  
 }
